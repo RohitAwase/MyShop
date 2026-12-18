@@ -10,8 +10,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (cart.length === 0) {
       cartContainer.innerHTML = "<h3>Your cart is empty!</h3>";
+      checkList.hidden = true;
       return;
     }
+
+    checkList.hidden = false;
 
     cart.forEach((item) => {
       const card = document.createElement("div");
