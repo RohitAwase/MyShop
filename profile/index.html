@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="description" content="" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MyShop</title>
+  <link rel="stylesheet" href="../navbar/styles.css">
+  <script src="../navbar/script.js" defer></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <myshop-navbar></myshop-navbar>
+  <div>
+    <h2>My Profile</h2>
+    <form id="name">
+
+      <input type="text" id="firstname" name="firstname" required placeholder="firstname"><br><br>
+
+
+      <input type="text" id="lastname" name="lastname" required placeholder="lastname"><br><br>
+
+      <button type="submit">Save info</button>
+    </form>
+  </div>
+  <h2>Edit Password</h2>
+  <div>
+    <form id="passwordForm">
+
+      <input type="password" id="oldPassword" name="oldPassword" required placeholder="oldPassword"><br><br>
+
+
+      <input type="password" id="newPassword" name="newPassword" required placeholder="newPassword"><br><br>
+
+
+      <input type="password" id="confirmPassword" name="confirmPassword" required placeholder="confirmPassword"><br><br>
+
+      <button type="submit">Change Password</button>
+
+    </form>
+  </div>
+  <button id="logout" type="button">Logout</button>
+  <script src="script.js"></script>
+</body>
+
+</html>

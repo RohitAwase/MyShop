@@ -1,0 +1,171 @@
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f4f5f7;
+  color: #222;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Main Profile Heading */
+body > h2 {
+  width: 90%;
+  max-width: 650px;
+  margin: 30px auto 0;
+  padding: 25px 30px 0;
+  background-color: #fff;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+/* Profile Container */
+body > div:has(#name) {
+  width: 90%;
+  max-width: 650px;
+  margin: 25px auto 0;
+  padding: 30px;
+  background-color: #fff;
+  border-radius: 8px 8px 0 0;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.07);
+}
+
+/* Headings */
+h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+/* Forms */
+form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 16px;
+}
+
+/* Inputs */
+form input {
+  width: 100%;
+  height: 46px;
+  padding: 0 14px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+  font-size: 15px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+form input::placeholder {
+  color: #888;
+  text-transform: capitalize;
+}
+
+form input:focus {
+  border-color: #222;
+  box-shadow: 0 0 0 3px rgba(34, 34, 34, 0.1);
+}
+
+/* Buttons */
+button {
+  width: 160px;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 5px;
+  background-color: #222;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #444;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* Password Section */
+body > div:has(#passwordForm) {
+  width: 90%;
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 25px 30px 30px;
+  background-color: #fff;
+  border-radius: 0 0 8px 8px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.07);
+}
+
+/* Logout Button */
+#logout {
+  display: block;
+  width: 160px;
+  margin: 30px auto 45px;
+  background-color: #d93636;
+}
+
+#logout:hover {
+  background-color: #b92525;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  body > h2,
+  body > div:has(#name),
+  body > div:has(#passwordForm) {
+    width: 92%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  body > h2 {
+    padding: 20px 18px 0;
+    font-size: 21px;
+  }
+
+  body > div:has(#name) {
+    margin-top: 20px;
+    padding: 22px 18px;
+  }
+
+  body > div:has(#passwordForm) {
+    padding: 20px 18px 24px;
+  }
+
+  h2 {
+    font-size: 21px;
+    margin-bottom: 20px;
+  }
+
+  form {
+    gap: 13px;
+  }
+
+  form input {
+    height: 44px;
+    font-size: 14px;
+  }
+
+  form button,
+  #logout {
+    width: 100%;
+  }
+
+  #logout {
+    width: 92%;
+    max-width: 650px;
+    margin: 25px auto 35px;
+  }
+}

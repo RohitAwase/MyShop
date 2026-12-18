@@ -1,0 +1,82 @@
+/* Navbar */
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  font-family: "Roboto", sans-serif;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #272727;
+  color: rgb(232, 232, 232);
+}
+
+.nav-left,
+.nav-right {
+  display: flex;
+  align-items: center;
+}
+
+.nav-left a {
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  font-size: 1.4rem;
+}
+
+.nav-right {
+  gap: 2rem;
+}
+
+.nav-right a {
+  color: rgb(170, 170, 170);
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.nav-right a:hover {
+  opacity: 0.7;
+}
+
+/* Responsive navbar */
+
+@media (max-width: 900px) {
+  .navbar {
+    padding: 1rem 1.25rem;
+  }
+
+  .nav-right {
+    gap: 0.75rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .nav-right {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.75rem 1rem;
+  }
+
+  .nav-right a {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .nav-right {
+    gap: 0.5rem;
+  }
+
+  .nav-right a {
+    font-size: 0.8rem;
+  }
+}
